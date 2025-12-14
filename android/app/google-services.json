@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708985350652",
+    "project_id": "jinsoul-1d68e",
+    "storage_bucket": "jinsoul-1d68e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708985350652:android:afb159c28fb82ec37a6a79",
+        "android_client_info": {
+          "package_name": "com.example.sekalilagi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCloxW0jjLfxcT6CGaUdo0h_I31-f7FCfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
